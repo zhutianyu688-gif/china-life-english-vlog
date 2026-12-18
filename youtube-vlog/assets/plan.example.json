@@ -1,0 +1,76 @@
+{
+  "project": "China Life · Opening excerpt for timing tests",
+  "language": "en",
+  "source_dir": "raw",
+  "target_resolution": "1920x1080",
+  "target_fps": 29.97,
+  "rules": {
+    "no_vo_over_aroll": true,
+    "use_bgm": false,
+    "safety_exclusions": [
+      {
+        "file": "street.mp4",
+        "in": 6,
+        "out": 8,
+        "reason": "示例禁用区间"
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "出发",
+      "audio_mode": "VO",
+      "file": "street.mp4",
+      "in": 0,
+      "out": 4.5,
+      "ambient_db": -24,
+      "visual": "空街切向创作者正脸",
+      "vo_or_dialogue": "The street is empty. The first bus is full.",
+      "visual_subcuts": [
+        {
+          "file": "street.mp4",
+          "in": 0,
+          "max_out": 2.4,
+          "weight": 0.48,
+          "visual": "空街"
+        },
+        {
+          "file": "station.mp4",
+          "in": 0,
+          "max_out": 2.6,
+          "weight": 0.52,
+          "visual": "创作者在站台的自然正脸"
+        }
+      ],
+      "edit_note": "整句连读，画面切换时不要断声"
+    },
+    {
+      "id": "S02",
+      "chapter": "出发",
+      "audio_mode": "A-ROLL",
+      "file": "station.mp4",
+      "in": 3,
+      "out": 5.5,
+      "ambient_db": 0,
+      "visual": "现场问答",
+      "vo_or_dialogue": "When's the next bus?",
+      "edit_note": "保留问句尾音"
+    },
+    {
+      "id": "S03",
+      "chapter": "站台",
+      "audio_mode": "AMBIENT",
+      "file": "station.mp4",
+      "in": 6,
+      "out": 9,
+      "ambient_db": -7,
+      "visual": "车辆进站",
+      "vo_or_dialogue": "",
+      "chapter_card": {
+        "title": "THE BUS STOP",
+        "subtitle": "Early morning"
+      }
+    }
+  ]
+}

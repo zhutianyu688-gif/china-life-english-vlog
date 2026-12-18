@@ -1,0 +1,4 @@
+interface:
+  display_name: "China Life · 中国生活英文 Vlog"
+  short_description: "面向海外观众制作中国生活英文长视频，从八章分镜到剪辑与发布包装"
+  default_prompt: "用 $youtube-vlog 根据我的中国生活素材和本地配置，制作英文口播、八章分镜、剪辑单与纯 VO 提词稿。"
